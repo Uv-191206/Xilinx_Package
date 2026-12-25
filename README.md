@@ -21,11 +21,16 @@ Click on the following link for access to package & download the zip file.
 2) Now extract the content of " xilinx_compressed_full_package " in the " Xilinx ISE " folder.
 
 *Note : The folder now should contain 5 different files ie  as follows :
--> Xilinx_ISE_14.7_Win10_14.7_VM_0213_1
--> CDM212364_Setup
--> VC_redist.x64
--> VirtualBox-7.2.4-170995-Win
--> Xilinx_Unified_2023.1_0507_1903_Win64 
+
+2.1) Xilinx_ISE_14.7_Win10_14.7_VM_0213_1
+
+2.2) CDM212364_Setup
+
+2.3) VC_redist.x64
+
+2.4) VirtualBox-7.2.4-170995-Win
+
+2.5) Xilinx_Unified_2023.1_0507_1903_Win64 
 
 ** Follow the steps below for download: (Consider requirements : WINDOWS 11 MOST PREFERED , WINDOWS 10 Might face few issues.)
 
@@ -75,9 +80,17 @@ Virtual Port COM driver.
 
 13) To check if drivers are working correctly , you can simply go to device manager > universal serial bus controllers or similar > Check for Virtual USB driver or Converter A & Converter B while XILINX is running & Cable is connected to your PC and Board Correctly.
 
-14) Your setup is complete.PLEASE DOWNLOAD THE 3 FILES FROM THIS REPOSITORY :1)"EDGE Board_programming steps" 2)"edge spartan6 dev board user manual v2" 3) "ucf file". THESE 3 FILES WILL HELP YOU ONCE AGAIN WITH PHYSICAL SETUP ON SPARTAN 6 BOARD SETUP AND VERIFICATION OF PROJECT. The steps below are only related to error fixing(Virtualization & Bios related).
+14) Your setup is complete.PLEASE DOWNLOAD THE 3 FILES FROM THIS REPOSITORY :
 
-15) PLEASE USE A VALID CHARUSAT ONLY ACCOUNT TO ACCESS THE ERROR FIX GUIDE.
+15) 15.1)"EDGE Board_programming steps".
+
+    15.2)"edge spartan6 dev board user manual v2".
+
+    15.3) "ucf file".
+
+    THESE 3 FILES WILL HELP YOU ONCE AGAIN WITH PHYSICAL SETUP ON SPARTAN 6 BOARD SETUP AND VERIFICATION OF PROJECT. The steps below are only related to error fixing(Virtualization & Bios related).
+
+16) PLEASE USE A VALID CHARUSAT ONLY ACCOUNT TO ACCESS THE ERROR FIX GUIDE.
 LINK : https://docs.google.com/document/d/18t8s0CYVx5nhyeNInGuHkk2OkNqRovThyryOmzEexfI/edit?usp=sharing
 
 
