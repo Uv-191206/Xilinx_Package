@@ -1,5 +1,7 @@
 # Xilinx_Package
-This repository contains initial files for xilinx version installation guide and requirements needed while downloading ISE suit on Virtual Box Oracle.
+This repository contains initial files for xilinx version installation guide and requirements needed while downloading ISE suit on Virtual Box BY Oracle.
+
+**MAC OS currently doesnt support this process of installation so sincerly only windows 10/11 is a valid option for download.
 
  (Note : This link might get updated soon after maintainance on this Repository) 
  
@@ -54,7 +56,7 @@ Once the Virtual box is download , click open , Choose Basic mode , or close the
 
    -> If the command returns : "Virtualization is Enabled" , You dont need to worry.
 
-   ** In case you failed at this step Dont worry. Follow Step X and fix the errors , then follow the process left from step 5 to continue downloading.
+   ** In case you failed at this step Dont worry. Follow Step 15 and fix the errors , then follow the process left from step 5 to continue downloading.
 
 6) In the drive , where you have saved " Xilinx ISE". Create a new folder in the same directory named " Xilinx_example_folder". This ensures that after linking the Physical Drive address to the virtual machine , your data read/write happens accurately on both the sides and ALWAYS STORE YOUR TEST PROGRAMS AND PROJECTS IN THE SAME FOLDER FOR THE USAGE.
 
@@ -66,16 +68,29 @@ Once the Virtual box is download , click open , Choose Basic mode , or close the
 
 10) Again if the download is successful you have to follow the steps of the video from 10:25 onwards & check how the project navigator works.
 
-11) **Any error caused due to virtualization , is treated in Step X, so consider fixing it and later follow either step 5 or remaining steps to continue.
+11) **Any error caused due to virtualization , is treated in Step 15, so consider fixing it and later follow either step 5 or remaining steps to continue.
 
 12) Note for physical board verification , you need to (run as administrator) the file and download "CDM212364_Setup" for the
 Virtual Port COM driver.
 
 13) To check if drivers are working correctly , you can simply go to device manager > universal serial bus controllers or similar > Check for Virtual USB driver or Converter A & Converter B while XILINX is running & Cable is connected to your PC and Board Correctly.
 
-14) Your setup is complete. The steps below are only related to error fixing.
+14) Your setup is complete.PLEASE DOWNLOAD THE 3 FILES FROM THIS REPOSITORY :1)"EDGE Board_programming steps" 2)"edge spartan6 dev board user manual v2" 3) "ucf file". THESE 3 FILES WILL HELP YOU ONCE AGAIN WITH PHYSICAL SETUP ON SPARTAN 6 BOARD SETUP AND VERIFICATION OF PROJECT. The steps below are only related to error fixing(Virtualization & Bios related).
 
-15) 
+15) PLEASE USE A VALID CHARUSAT ONLY ACCOUNT TO ACCESS THE ERROR FIX GUIDE.
+LINK : https://docs.google.com/document/d/18t8s0CYVx5nhyeNInGuHkk2OkNqRovThyryOmzEexfI/edit?usp=sharing
+
+
+****************************************************************************************************************************
+  V.T. Patel Department of Electronics & Communication Engineering ,CSPIT, CHARUSAT.
+  Open-source author : 25EC112 Yuvrajsinh Rathod.
+  Credits : Dr. Arpita Patel (arpitapatel.ec@charusat.ac.in).
+***************************************************************************************************************************
+
+
+ 
+
+*****************************************END OF README*******************************************************************
  
    
 
